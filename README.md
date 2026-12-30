@@ -90,6 +90,6 @@ zsh scripts/test_beam_quality.zsh BeamPipeFitterTests
 
 ## License
 
-Copyright © 2026 Sergey Solovyev (FenixSSA) and Beam contributors.
+Copyright © 2026 FenixSSA and contributors.
 
 Original Beam contributions are covered by the [Apache License 2.0](LICENSE) unless a file carries separate terms. Existing BSD notices and third-party licenses remain in effect. See [NOTICE](NOTICE) and the [license inventory](licenses/README.md) for attribution and dependency details.
