@@ -1,0 +1,63 @@
+/lib
+.DS_Store
+.settings/language.settings.xml
+.idea/
+.vscode
+cmake-build-debug/
+compile_flags.txt
+tags
+build_*
+*.bak
+build-*
+!/scripts/build_beam_laszip.sh
+
+# Coverage output
+coverage-html/
+lcov.info
+*.gcda
+*.gcno
+
+# Documentation output
+doc/
+# Python bytecode
+__pycache__/
+# Generated from Doxyfile.in by CMake.
+Doxyfile
+
+# Local dependency builds
+vcpkg/
+vcpkg_installed/
+vcpkg_binaries/
+vcpkg_deps_from_source/
+
+/build-beam-opencv/
+!/scripts/build_beam_opencv.sh
+
+# Local scan packages, diagnostics and test output
+*.beamscan
+*.rgbd
+*.xcresult
+beam-telemetry-*.ndjson
+/BeamCaptureChecks/
+/BeamDiagnostics/
+
+# Source-only repository: never commit private scans, exports or signing credentials.
+/build/
+/DerivedData/
+*.ply
+*.las
+*.laz
+*.obj
+*.rvt
+*.rfa
+*.ifc
+*.bimc
+*.dwg
+*.ipa
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+*.key
+.env
+.env.*

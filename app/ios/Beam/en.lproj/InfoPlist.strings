@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Beam";
+"CFBundleName" = "Beam";
+"NSCameraUsageDescription" = "The camera is used for scanning (ideally with LiDAR).";
+"NSLocationWhenInUseUsageDescription" = "Beam can save the scan location when GPS is enabled.";

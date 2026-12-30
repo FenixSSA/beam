@@ -1,0 +1,30 @@
+name: Beam
+
+on:
+  pull_request:
+    branches: [dev, main]
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    name: Release metadata and synthetic regressions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install test dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zsh python3-numpy
+      - name: Check release settings, fixtures, geometry and telemetry
+        run: |
+          /usr/bin/python3 -c 'import numpy'
+          /usr/bin/python3 -B -m unittest discover -s scripts/tests -p 'test_beam_*.py' -v
+      - name: Check exchange formats with simulated Revit connectors
+        run: |
+          /usr/bin/python3 -B scripts/tests/test_beam_revit_alignment.py
+          /usr/bin/python3 -B scripts/tests/test_beam_revit_connections.py

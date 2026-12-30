@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Beam";
+"NSCameraUsageDescription" = "Beam использует камеру и LiDAR для сканирования с измерением глубины.";

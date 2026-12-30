@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "state": "template",
+  "protocol_id": null,
+  "frozen_at": null,
+  "tuning_object_ids": [],
+  "held_out_object_ids": [],
+  "objects": [
+    {
+      "object_id": null,
+      "room_id": null,
+      "alignment_marker_ids": [],
+      "control_marker_ids": [],
+      "route_id": null,
+      "route_description": null,
+      "light_conditions": null,
+      "view_distance_mm": null,
+      "view_angle_deg": null,
+      "reference_frame_and_axes": null,
+      "observations": [
+        {
+          "target_id": null,
+          "quantity": null,
+          "intended_use": null,
+          "tool_and_method": null,
+          "measured_reference_mm": null,
+          "reference_uncertainty_mm": null,
+          "allowed_abs_error_mm": null,
+          "allowed_coverage_loss_fraction": null,
+          "field_record_id": null
+        }
+      ]
+    }
+  ],
+  "resource_budgets_with_units": {},
+  "scheduled_repeats": [],
+  "locked_reference_record_id": null
+}

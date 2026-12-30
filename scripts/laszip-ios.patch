@@ -1,0 +1,22 @@
+diff --git a/src/mydefs.cpp b/src/mydefs.cpp
+index ab9f3bf..de5e67e 100644
+--- a/src/mydefs.cpp
++++ b/src/mydefs.cpp
+@@ -296,15 +296,9 @@ FILE* LASfopen(const char* const filename, const char* const mode) {
+ /// <param name="onFailMsg">message type on failure</param>
+ void FileDelete(std::string filename, LAS_MESSAGE_TYPE onFailMsg) {
+   if (filename.empty()) return;
+-  std::string cmd;
+-#ifdef _WIN32
+-  cmd = "del ";
+-#else
+-  cmd = "rm ";
+-#endif
+-  cmd += filename;
+   LASMessage(LAS_VERY_VERBOSE, "deleting '%s'", filename.c_str());
+-  int res = system(cmd.c_str());
++  // Beam iOS patch: iOS does not provide system(). Delete the exact path with POSIX unlink.
++  int res = unlink(filename.c_str());
+   if (res != 0) {
+     LASMessage(onFailMsg, "delete of file '%s' failed [%d]", filename.c_str(), res);
+   }
